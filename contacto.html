@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlogDeMariHu</title>                             <!--1 titulo -->
+    <link rel="stylesheet" href="css/normalize.css">        <!--2 normalize -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">            <!--3 style-->
+</head>
+<body>
+
+    <header class="header">
+
+        <div class="contenedor">
+            <div class="barra">
+                <a class="logo" href="index.html">
+                    <h1 class="logo__nombre no-margin centrar-texto">Blog <span class="logo__bold">MariHu!</span></h1>
+                </a>
+                <nav class="navegacion">
+                    <a href="nosotros.html" class="navegacion__enlace">Nosotros</a> <!-- a.navegacion__enlace*3 -->
+                    <a href="cursos.html" class="navegacion__enlace">Cursos</a>
+                    <a href="contacto.html" class="navegacion__enlace">Contacto</a>
+
+                </nav>
+            </div> <!--Fin barra-->
+
+        </div> <!--Fin contenedor-->
+        
+        
+        <div class="header__texto">
+            <h2 class="no-margin">Blog de Marihuana con consejos y cursos</h2>
+            <p class="no-margin">Aprende de los expertos con las mejores recetas y consejos</p>
+
+        </div> <!--Fin header__texto-->
+       
+    </header>
+    <main class="contenedor ">  <!--Plantilla para las demas paginas sin contenido-principal-->
+        <h3 class="centrar-texto">Contacto</h3>
+
+            <div class="contacto-bg">
+            </div>  <!-- Fin contacto-bg-->
+
+            <form class="formulario"">
+                <div class="campo">
+                    <label class="campo__label" for="nombre">Nombre</label>   <!-- for="" facilita la seleccion al usuario con el raton-->
+                    <input class="campo__field"
+                        type="text" 
+                        placeholder="Tu Nombre" 
+                        id="nombre">
+                </div>
+                
+                <div class="campo">
+                    <label class="campo__label" for="email">E-mail</label>   <!-- for="" facilita la seleccion al usuario con el raton-->
+                    <input class="campo__field" 
+                        type="email" 
+                        placeholder="Tu E-mail" 
+                        id="email">
+                </div>
+
+                <div class="campo">
+                    <label class="campo__label" for="mensaje">Mensaje</label>   <!-- for="" facilita la seleccion al usuario con el raton-->
+                    <textarea class="campo__field campo__field--textarea"
+                        id="mensaje"
+                    ></textarea>
+                </div>
+                <div class="campo">
+                    <input type="submit" value="Enviar" class="boton boton--primario"> 
+                </div>
+            </form>
+        
+            <a href="index.html" class="boton boton--secundario">Inicio</a>
+
+        <!-- <a href="index.html" class="boton boton--secundario">Inicio</a> -->
+    
+    </main>  <!--Fin contenedor -->
+
+    <footer class="footer">
+        <div class="contenedor">
+            <div class="barra">
+                <a class="logo" href="index.html">
+                    <h2 class="logo__nombre no-margin centrar-texto">Blog <span class="logo__bold">MariHu!</span></h2>
+                </a>
+                <nav class="navegacion">
+                    <a href="nosotros.html" class="navegacion__enlace">Nosotros</a> <!-- a.navegacion__enlace*3 -->
+                    <a href="cursos.html" class="navegacion__enlace">Cursos</a>
+                    <a href="contacto.html" class="navegacion__enlace">Contacto</a>
+
+                </nav>
+            </div> <!--Fin barra-->
+        </div> <!-- Fin contenedor-->
+
+    </footer>
+    <script src="js/modernizr.js"></script>
+</body>
+
+</html>
